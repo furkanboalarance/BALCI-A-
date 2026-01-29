@@ -1,2 +1,2 @@
-# BALCI-A-
+# BALCI
 Aİ-Yapay Zeka
